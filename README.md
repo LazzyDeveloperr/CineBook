@@ -30,7 +30,7 @@ The app implements all 8 screens from the Figma design:
 
 ```bash
 # 1. Navigate to the project directory
-cd movie-booking-app
+cd cine-book
 
 # 2. Install dependencies
 npm install
